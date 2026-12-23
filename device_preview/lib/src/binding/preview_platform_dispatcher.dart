@@ -542,5 +542,8 @@ class PreviewPlatformDispatcher implements ui.PlatformDispatcher {
   String get defaultRouteName => host.defaultRouteName;
 
   @override
+  void resetInternalState() => host.resetInternalState();
+
+  @override
   String toString() => 'PreviewPlatformDispatcher(host: $host)';
 }
